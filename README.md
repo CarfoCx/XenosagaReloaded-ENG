@@ -4,14 +4,15 @@ English translation for *Xenosaga Episode I Reloaded: Chikara e no Ishi* (PS2, J
 
 ## What the patch does
 
-It turns your Japanese *Reloaded* disc image into an English one:
+It builds an English version of the Japanese *Reloaded* disc:
 
 - **Story, menus, items, battles and U.M.N.:** the official English script from the US release,
   *Xenosaga Episode I: Der Wille zur Macht*.
 - **Cutscenes:** the US release's English subtitles, timed to the English voice acting.
 - **Text only *Reloaded* has:** translated by hand.
 
-The patch contains no game data. It builds the English disc from your own copies of both games.
+The patch contains no game data. It builds the English disc from your own copies of both games and leaves
+your original files unchanged.
 
 ## You need
 
@@ -22,18 +23,19 @@ The patch contains no game data. It builds the English disc from your own copies
   | Xenosaga Episode I Reloaded - Chikara e no Ishi (Japan) | `8d0b2a84f27f54247981877d130aa573bf558d09` |
   | Xenosaga Episode I - Der Wille zur Macht (USA) | `a332b6fc32be58a20751049a2d78ef8a6ef83b2a` |
 
-- [Python 3.8 or newer](https://www.python.org/downloads/)
 - About 9 GB of free disk space
 
-## How to patch
+## How to patch (Windows)
 
-1. Download the zip from [Releases](../../releases) and unzip it.
-2. Double-click `xenosaga_reloaded_eng_patcher.py`.
-3. Drag the Japanese ISO into the window and press Enter. Do the same with the US ISO.
-4. The patcher checks both discs, writes `Xenosaga Episode I Reloaded ENG (v1.0).iso` next to the Japanese
-   ISO and verifies it. This takes a few minutes.
+1. Download `XenosagaReloaded_ENG_Patcher_v1.0.exe` from [Releases](../../releases).
+2. Open it. If Windows warns about an unknown app, click **More info**, then **Run anyway**.
+3. Click **Browse...** to choose your Japanese ISO, then your US ISO.
+4. Click **Patch**. It checks both discs, builds `Xenosaga Episode I Reloaded ENG (v1.0).iso` and verifies
+   it. This takes a few minutes.
 
-From a terminal: `python xenosaga_reloaded_eng_patcher.py JAPAN.iso USA.iso [OUTPUT.iso]`
+**Mac / Linux:** download `XenosagaReloaded_ENG_v1.0_python.zip`, unzip it and run
+`python3 xenosaga_reloaded_eng_patcher.py` (Python 3.8+ with Tkinter). The same window opens. Without a
+window: `python3 xenosaga_reloaded_eng_patcher.py JAPAN.iso USA.iso [OUTPUT.iso]`
 
 ## How to play
 
