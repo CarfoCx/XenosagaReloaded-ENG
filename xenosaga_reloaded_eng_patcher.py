@@ -11,7 +11,7 @@ Command line: xenosaga_reloaded_eng_patcher.py JAPAN.iso USA.iso [OUTPUT.iso]
 """
 import hashlib, json, lzma, os, struct, sys, threading, time
 
-VERSION = 'v1.0'
+VERSION = 'v1.1'
 PATCH_NAME = 'xenosaga_reloaded_eng.patch'
 MAGIC = b'XSRENG\x00\x01'
 CHUNK = 8 << 20

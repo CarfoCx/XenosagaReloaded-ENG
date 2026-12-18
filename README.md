@@ -27,13 +27,13 @@ your original files unchanged.
 
 ## How to patch (Windows)
 
-1. Download `XenosagaReloaded_ENG_Patcher_v1.0.exe` from [Releases](../../releases).
+1. Download `XenosagaReloaded_ENG_Patcher_v1.1.exe` from [Releases](../../releases).
 2. Open it. If Windows warns about an unknown app, click **More info**, then **Run anyway**.
 3. Click **Browse...** to choose your Japanese ISO, then your US ISO.
-4. Click **Patch**. It checks both discs, builds `Xenosaga Episode I Reloaded ENG (v1.0).iso` and verifies
+4. Click **Patch**. It checks both discs, builds `Xenosaga Episode I Reloaded ENG (v1.1).iso` and verifies
    it. This takes a few minutes.
 
-**Mac / Linux:** download `XenosagaReloaded_ENG_v1.0_python.zip`, unzip it and run
+**Mac / Linux:** download `XenosagaReloaded_ENG_v1.1_python.zip`, unzip it and run
 `python3 xenosaga_reloaded_eng_patcher.py` (Python 3.8+ with Tkinter). The same window opens. Without a
 window: `python3 xenosaga_reloaded_eng_patcher.py JAPAN.iso USA.iso [OUTPUT.iso]`
 
