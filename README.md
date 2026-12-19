@@ -41,6 +41,9 @@ window: `python3 xenosaga_reloaded_eng_patcher.py JAPAN.iso USA.iso [OUTPUT.iso]
 
 Open the patched ISO in [PCSX2](https://pcsx2.net/). PCSX2 needs a BIOS dumped from your own PS2.
 
+PCSX2 lists the game under its Japanese title, because it names games by disc serial. To show the English
+title, turn on **Settings → Interface → Prefer English Game Titles**.
+
 ## Known issues
 
 - The Event Replay scene thumbnails still show small Japanese subtitles.
